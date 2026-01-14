@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Routine Tracker</title>
+    <style>
+        /* Basic CSS for styling the page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #4a90e2;
+            margin-bottom: 20px;
+        }
+
+        .routine-item {
+            display: flex;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .routine-item:last-child {
+            border-bottom: none;
+        }
+
+        .routine-item label {
+            flex-grow: 1;
+            font-size: 1.1em;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        .routine-item input[type="checkbox"] {
+            /* Basic styling for the checkbox */
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+
+        /* Optional: Style for when an item is checked */
+        .routine-item input[type="checkbox"]:checked + label {
+            text-decoration: line-through;
+            color: #a0a0a0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🗓️ Daily Routine Checklist</h1>
+
+        <form id="routineForm">
+
+            <h2>⏰ Morning Activities</h2>
+            <div class="routine-item">
+                <input type="checkbox" id="wakeUp" name="wakeUp">
+                <label for="wakeUp">Wake up at [Your Time]</label>
+            </div>
+            <div class="routine-item">
+                <input type="checkbox" id="water" name="water">
+                <label for="water">Drink a glass of water</label>
+            </div>
+            <div class="routine-item">
+                <input type="checkbox" id="exercise" name="exercise">
+                <label for="exercise">Exercise/Stretch for 30 minutes</label>
+            </div>
+            <div class="routine-item">
+                <input type="checkbox" id="breakfast" name="breakfast">
+                <label for="breakfast">Eat a healthy breakfast</label>
+            </div>
+
+            <h2>📝 Daily Tasks</h2>
+            <div class="routine-item">
+                <input type="checkbox" id="work" name="work">
+                <label for="work">Focus on 3 main work/study tasks</label>
+            </div>
+            <div class="routine-item">
+                <input type="checkbox" id="read" name="read">
+                <label for="read">Read a book for 20 minutes</label>
+            </div>
+            <div class="routine-item">
+                <input type="checkbox" id="email" name="email">
+                <label for="email">Check and clear emails</label>
+            </div>
+
+            <h2>🌙 Evening Routine</h2>
+            <div class="routine-item">
+                <input type="checkbox" id="dinner" name="dinner">
+                <label for="dinner">Prepare/Eat dinner</label>
+            </div>
+            <div class="routine-item">
+                <input type="checkbox" id="tidy" name="tidy">
+                <label for="tidy">Tidy up main living space</label>
+            </div>
+            <div class="routine-item">
+                <input type="checkbox" id="bedTime" name="bedTime">
+                <label for="bedTime">Be in bed by [Your Bedtime]</label>
+            </div>
+            <div class="routine-item">
+                <input type="checkbox" id="digitalDetox" name="digitalDetox">
+                <label for="digitalDetox">No screens 1 hour before sleep</label>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
